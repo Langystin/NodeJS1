@@ -1,0 +1,13 @@
+{
+  "name": "watcher",
+  "version": "0.1.0",
+  "main": "1.js",
+  "scripts": {
+    "server:start": "node ./src/server.js",
+    "client:start": "node ./src/client.js"
+  },
+  "author": "",
+  "type": "module",
+  "license": "ISC",
+  "description": ""
+}
